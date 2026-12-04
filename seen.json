@@ -330,5 +330,9 @@
   "https://kereby.dk/bolig/dantes-plads-4-4-th-1556-kobenhavn-v/": {
     "address": "Dantes Plads 4, 4. th, 1556 København V",
     "status": "Ledig"
+  },
+  "Bjelkes Allé 18, 5., 2200 København N": {
+    "address": "Bjelkes Allé 18, 5., 2200 København N",
+    "status": "Reserveret"
   }
 }
