@@ -285,7 +285,7 @@
   },
   "Drogdensgade 4, 5., 2300 København S": {
     "address": "Drogdensgade 4, 5., 2300 København S",
-    "status": "Reserveret"
+    "status": "Udlejet"
   },
   "Ved Klosteret 4, st. th, 2100 København Ø": {
     "address": "Ved Klosteret 4, st. th, 2100 København Ø",
@@ -325,7 +325,7 @@
   },
   "Nørrebrogade 28, 3., 2200 København N": {
     "address": "Nørrebrogade 28, 3., 2200 København N",
-    "status": "Reserveret"
+    "status": "Udlejet"
   },
   "https://kereby.dk/bolig/dantes-plads-4-4-th-1556-kobenhavn-v/": {
     "address": "Dantes Plads 4, 4. th, 1556 København V",
