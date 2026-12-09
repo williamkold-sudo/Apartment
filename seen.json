@@ -334,5 +334,9 @@
   "Bjelkes Allé 18, 5., 2200 København N": {
     "address": "Bjelkes Allé 18, 5., 2200 København N",
     "status": "Reserveret"
+  },
+  "Sortedam Dossering 45, 5. tv, 2200 København N": {
+    "address": "Sortedam Dossering 45, 5. tv, 2200 København N",
+    "status": "Reserveret"
   }
 }
