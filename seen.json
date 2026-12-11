@@ -338,5 +338,9 @@
   "Sortedam Dossering 45, 5. tv, 2200 København N": {
     "address": "Sortedam Dossering 45, 5. tv, 2200 København N",
     "status": "Reserveret"
+  },
+  "https://kereby.dk/bolig/jagtvej-183-4-tv-2100-kobenhavn/": {
+    "address": "Jagtvej 183, 4. tv, 2100 København Ø",
+    "status": "Ledig"
   }
 }
