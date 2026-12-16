@@ -346,5 +346,9 @@
   "Rodosvej 3, 1. th, 2300 København S": {
     "address": "Rodosvej 3, 1. th, 2300 København S",
     "status": "Reserveret"
+  },
+  "Amagerbrogade 238B, 4. th, 2300 København S": {
+    "address": "Amagerbrogade 238B, 4. th, 2300 København S",
+    "status": "Reserveret"
   }
 }
